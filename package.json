@@ -1,0 +1,38 @@
+{
+  "name": "stryker-abap-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example project: mutation testing of ABAP classes with stryker-abap",
+  "keywords": [
+    "abap",
+    "abap-unit",
+    "mutation-testing",
+    "stryker",
+    "example"
+  ],
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Tobias Hofmann",
+    "url": "https://www.itsfullofstars.de"
+  },
+  "homepage": "https://github.com/tobiashofmann/stryker-abap-example#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tobiashofmann/stryker-abap-example.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tobiashofmann/stryker-abap-example/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "mutation": "stryker-abap run",
+    "survivors": "stryker-abap survivors"
+  },
+  "devDependencies": {
+    "@abap/stryker-cli": "0.1.1",
+    "@abap/stryker-config": "0.1.1"
+  }
+}
