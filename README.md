@@ -18,7 +18,7 @@ npx stryker-abap run
 
 **Result**
 
-338 mutants, score 98.5 %, 5 survived. The console shows a table per file and per mutator. The report with the ABAP source and its mutants is `reports/mutation/mutation.html`.
+338 mutants, score 98.5 %, 5 survived. The console shows a table per file and per mutator. The report with the ABAP source and its mutants is `reports/mutation/mutation.html`. The report of the latest run on `main` is [online](https://tobiashofmann.github.io/stryker-abap-example/).
 
 **Configuration**
 
@@ -75,7 +75,7 @@ Then ask the assistant, e.g. "analyse the surviving mutants". The result for thi
 
 [`.github/workflows/mutation.yml`](.github/workflows/mutation.yml) runs the mutation test on every push and pull request, lists the survivors in the log and uploads `reports/mutation/` as artifact `mutation-report`.
 
-On every push to `main` it also publishes the HTML report to GitHub Pages. This needs one setting in the repository:
+On every push to `main` it also publishes the HTML report to [GitHub Pages](https://tobiashofmann.github.io/stryker-abap-example/). This needs one setting in the repository:
 Settings > Pages > Source: "GitHub Actions".
 
 ## Dependencies
