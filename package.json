@@ -32,7 +32,7 @@
     "survivors": "stryker-abap survivors"
   },
   "devDependencies": {
-    "@abap/stryker-cli": "0.1.1",
-    "@abap/stryker-config": "0.1.1"
+    "@abap/stryker-cli": "0.2.1",
+    "@abap/stryker-config": "0.2.1"
   }
 }
